@@ -2,7 +2,7 @@
   "name": "spur",
   "package": "spur",
   "version": "1.0.0",
-  "title": "مكتبة spur — مكتبة spur للغة APL للغة APL",
+  "title": "مكتبة spur للغة APL",
   "description": "مكتبة spur للغة APL. كلمات عربية للغة APL تلف حزمة spur.",
   "entry": "spur_funcs.py",
   "license": "PSF-2.0",
