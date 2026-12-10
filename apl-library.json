@@ -1,20 +1,20 @@
 {
-  "name": "spur",
-  "package": "spur",
-  "version": "1.0.0",
-  "title": "مكتبة spur للغة APL",
-  "description": "مكتبة spur للغة APL. كلمات عربية للغة APL تلف حزمة spur.",
-  "entry": "spur_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "spur"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "spur"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-spur"
+ "name": "spur",
+ "package": "spur",
+ "version": "1.0.0",
+ "title": "مكتبة spur للغة APL",
+ "description": "تنفيذ الأوامر محليًا وعبر SSH بأسماء عربية: النتائج والملفات.",
+ "entry": "spur_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "spur"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "spur"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-spur"
 }
